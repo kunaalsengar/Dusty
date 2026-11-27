@@ -1,0 +1,27 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+*.secret
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Downloaded MediaPipe task bundle (if placed locally)
+*.task
